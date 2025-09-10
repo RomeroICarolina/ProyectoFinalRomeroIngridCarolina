@@ -1,0 +1,38 @@
+[
+  {
+    "id": "p1",
+    "name": "Rinomodelación - sesión",
+    "description": "Rinomodelación no quirúrgica, resultados inmediatos.",
+    "price": 15000.00,
+    "stock": 5,
+    "image": "images/rinomodelacion.jpg"
+  },
+
+  {
+    "id": "p2",
+    "name": "Diseño de labios",
+    "description": "Aumento y contorno de labios con ácido hialurónico.",
+    "price": 12000.00,
+    "stock": 8,
+    "image": "images/labios.jpg"
+  },
+
+  {
+    "id": "p3",
+    "name": "Toxina botulínica - zona",
+    "description": "Tratamiento antiarrugas focal.",
+    "price": 8000.00,
+    "stock": 20,
+    "image": "images/toxina.jpg"
+  },
+
+  {
+    "id": "p4",
+    "name": "Consulta inicial + plan",
+    "description": "Consulta presencial y plan de tratamiento personalizado.",
+    "price": 5000.00,
+    "stock": 50,
+    "image": "images/consulta.jpg"
+  }
+]
+
